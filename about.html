@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About — Space Explorer</title>
+<link rel="stylesheet" href="styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Exo+2:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+        <circle cx="16" cy="16" r="14" stroke="#00d4ff" stroke-width="1.5"/>
+        <circle cx="16" cy="16" r="3" fill="#00d4ff"/>
+        <ellipse cx="16" cy="16" rx="14" ry="5" stroke="#00d4ff" stroke-width="1" opacity=".4"/>
+      </svg>
+      <span>Space<em>Explorer</em></span>
+    </a>
+    <button class="burger" id="burger"><span></span><span></span><span></span></button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="explore.html">Explore</a></li>
+      <li><a href="missions.html">Missions</a></li>
+      <li><a href="discoveries.html">Discoveries</a></li>
+      <li><a href="about.html" class="active">About</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="page-hero page-hero--about">
+  <div class="stars-layer" id="starsLayer"></div>
+  <div class="ph-content">
+    <div class="section-label">About Project</div>
+    <h1>About <em>Space Explorer</em></h1>
+    <p>Mission to make the Universe accessible to everyone</p>
+  </div>
+</div>
+
+<!-- NASA Challenge Section -->
+<section class="about-section">
+  <div class="about-grid">
+    <div class="about-text">
+      <div class="section-label">What is</div>
+      <h2>NASA Space Apps <em>Challenge</em></h2>
+      <p>NASA Space Apps Challenge is an annual international hackathon organized by NASA in partnership with organizations worldwide. It's the largest global hackathon: over 36,000 participants from 150+ countries spend 48 hours creating solutions to real NASA challenges.</p>
+      <p>Our project was created as part of the <strong>"Embiggen Your Eyes!"</strong> challenge — a task to build tools for working with massive astronomical images, making them accessible and understandable to a wide audience.</p>
+      <div class="about-badges">
+        <span class="badge">🌍 150+ countries</span>
+        <span class="badge">👥 36,000+ participants</span>
+        <span class="badge">⏱️ 48 hours</span>
+        <span class="badge">🏆 Annual since 2012</span>
+      </div>
+    </div>
+    <div class="about-visual">
+      <div class="nasa-logo-block">
+        <div class="nasa-circle">
+          <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="100" cy="100" r="96" stroke="#00d4ff" stroke-width="1.5" opacity=".3"/>
+            <circle cx="100" cy="100" r="70" stroke="#00d4ff" stroke-width="1" opacity=".2"/>
+            <circle cx="100" cy="100" r="44" fill="#00d4ff" opacity=".05" stroke="#00d4ff" stroke-width="1"/>
+            <ellipse cx="100" cy="100" rx="96" ry="30" stroke="#00d4ff" stroke-width="1" opacity=".4"/>
+            <circle cx="100" cy="100" r="8" fill="#00d4ff"/>
+            <!-- orbit dots -->
+            <circle cx="196" cy="100" r="4" fill="#a855f7"/>
+            <circle cx="4" cy="100" r="4" fill="#ff6b35"/>
+            <circle cx="100" cy="4" r="4" fill="#ffd700"/>
+          </svg>
+          <div class="nasa-text">
+            <span>NASA</span>
+            <small>Space Apps</small>
+          </div>
+        </div>
+        <div class="challenge-name">Embiggen<br>Your Eyes!</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Project Goal -->
+<section class="about-section about-section--dark">
+  <div class="section-label">Project Goal</div>
+  <h2 class="section-title">Why does<br><em>Space Explorer</em> exist?</h2>
+  <div class="goals-grid">
+    <div class="goal-card">
+      <div class="goal-num">01</div>
+      <h4>Democratizing Science</h4>
+      <p>Terabytes of NASA's astronomical data are stored in archives inaccessible to most people. We make this data convenient for anyone to explore — from students to scientists.</p>
+    </div>
+    <div class="goal-card">
+      <div class="goal-num">02</div>
+      <h4>Learning Through Experience</h4>
+      <p>Instead of boring textbooks — living exploration. Users control the scale, click on objects and receive scientific facts in an interactive format.</p>
+    </div>
+    <div class="goal-card">
+      <div class="goal-num">03</div>
+      <h4>Working with Big Data</h4>
+      <p>Modern telescopes produce petabytes of data. Our platform demonstrates how tile-based rendering technologies enable working with images of any size directly in the browser.</p>
+    </div>
+    <div class="goal-card">
+      <div class="goal-num">04</div>
+      <h4>Inspiration</h4>
+      <p>We believe that by seeing the "Pillars of Creation" or James Webb images with interactive zoom, young people will want to become astronomers, engineers and explorers.</p>
+    </div>
+  </div>
+</section>
+
+<!-- How it works -->
+<section class="about-section">
+  <div class="section-label">How It Works</div>
+  <h2 class="section-title">Explore the Universe<br>in <em>3 steps</em></h2>
+  <div class="steps-flow">
+    <div class="step">
+      <div class="step-num">1</div>
+      <div class="step-line"></div>
+      <div class="step-body">
+        <h4>Choose a Region</h4>
+        <p>Open the interactive map on the "Explore" page. Select the type of objects — galaxies, nebulae, craters.</p>
+        <a href="explore.html" class="step-link">Go →</a>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">2</div>
+      <div class="step-line"></div>
+      <div class="step-body">
+        <h4>Zoom In</h4>
+        <p>Use the mouse wheel or +/− buttons to zoom. Tile rendering loads details as you magnify — just like Google Maps.</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">3</div>
+      <div class="step-line end"></div>
+      <div class="step-body">
+        <h4>Click on an Object</h4>
+        <p>Click on a marked point — a scientific card will open with data, coordinates and the history of the object's discovery.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Team / Tech -->
+<section class="about-section about-section--dark">
+  <div class="tech-two-col">
+    <div>
+      <div class="section-label">Technology</div>
+      <h2>Platform <em>Stack</em></h2>
+      <div class="tech-list">
+        <div class="tech-row">
+          <div class="tech-icon">🌐</div>
+          <div>
+            <strong>Frontend</strong>
+            <span>HTML5, CSS3, Vanilla JS + Canvas API</span>
+          </div>
+        </div>
+        <div class="tech-row">
+          <div class="tech-icon">🗺️</div>
+          <div>
+            <strong>Tile Rendering</strong>
+            <span>OpenSeadragon / Custom tile-zoom engine</span>
+          </div>
+        </div>
+        <div class="tech-row">
+          <div class="tech-icon">🛰️</div>
+          <div>
+            <strong>Data Sources</strong>
+            <span>NASA APOD API, Hubble Legacy Archive, HiRISE</span>
+          </div>
+        </div>
+        <div class="tech-row">
+          <div class="tech-icon">📊</div>
+          <div>
+            <strong>Image Formats</strong>
+            <span>FITS, Deep Zoom Image (DZI), WebP tiles</span>
+          </div>
+        </div>
+        <div class="tech-row">
+          <div class="tech-icon">☁️</div>
+          <div>
+            <strong>Hosting</strong>
+            <span>GitHub Pages / Vercel</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div>
+      <div class="section-label">Team</div>
+      <h2>Who <em>We Are</em></h2>
+      <div class="team-cards">
+        <div class="team-card">
+          <div class="team-avatar" style="background:linear-gradient(135deg,#a855f7,#00d4ff)">AK</div>
+          <div>
+            <strong>Chary Fayzullayev</strong>
+            <span>Team Lead & Project coordinator</span>
+          </div>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar" style="background:linear-gradient(135deg,#ff6b35,#ffd700)">DM</div>
+          <div>
+            <strong>Bahar Kurbanova</strong>
+            <span>Frontend Developer</span>
+          </div>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar" style="background:linear-gradient(135deg,#00d4ff,#a855f7)">ZA</div>
+          <div>
+            <strong>Meylis Meylis</strong>
+            <span>Data Science · NASA APIs</span>
+          </div>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar" style="background:linear-gradient(135deg,#ffd700,#ff6b35)">BS</div>
+          <div>
+            <strong>Gulshat Gulshat</strong>
+            <span>Backend · Image Processing</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="about-cta">
+  <div class="stars-layer" id="starsLayer2"></div>
+  <div class="cta-content">
+    <h2>Ready to Start Exploring?</h2>
+    <p>Open the interactive map and explore billions of light-years of the Universe right now.</p>
+    <div class="cta-btns">
+      <a href="explore.html" class="btn-primary">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        Start Exploring
+      </a>
+      <a href="missions.html" class="btn-ghost">View Missions</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a href="index.html" class="nav-logo">
+        <svg width="28" height="28" viewBox="0 0 32 32" fill="none">
+          <circle cx="16" cy="16" r="14" stroke="#00d4ff" stroke-width="1.5"/>
+          <circle cx="16" cy="16" r="3" fill="#00d4ff"/>
+          <ellipse cx="16" cy="16" rx="14" ry="5" stroke="#00d4ff" stroke-width="1" opacity=".4"/>
+        </svg>
+        <span>Space<em>Explorer</em></span>
+      </a>
+      <p>An educational platform for exploring NASA space data.</p>
+    </div>
+    <div class="footer-links">
+      <div class="fl-col">
+        <h5>Navigation</h5>
+        <a href="index.html">Home</a>
+        <a href="explore.html">Explore</a>
+        <a href="missions.html">Missions</a>
+        <a href="discoveries.html">Discoveries</a>
+        <a href="about.html">About</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Space Explorer · NASA Space Apps Challenge</span>
+    <span></span>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

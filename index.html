@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Space Explorer — NASA Space Apps Challenge</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Exo+2:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- ── NAV ── -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+        <circle cx="16" cy="16" r="14" stroke="#00d4ff" stroke-width="1.5"/>
+        <circle cx="16" cy="16" r="6" fill="#00d4ff" opacity=".15"/>
+        <circle cx="16" cy="16" r="3" fill="#00d4ff"/>
+        <ellipse cx="16" cy="16" rx="14" ry="5" stroke="#00d4ff" stroke-width="1" opacity=".4"/>
+      </svg>
+      <span>Space<em>Explorer</em></span>
+    </a>
+    <button class="burger" id="burger" aria-label="menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="explore.html">Explore</a></li>
+      <li><a href="missions.html">Missions</a></li>
+      <li><a href="discoveries.html">Discoveries</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ── HERO ── -->
+<section class="hero">
+  <div class="stars-layer" id="starsLayer"></div>
+  <div class="nebula-bg"></div>
+
+  <div class="hero-content">
+    <div class="hero-badge">
+      <span class="dot"></span>
+      NASA Space Apps Challenge 2024
+    </div>
+    <h1 class="hero-title">
+      <span class="line1">EXPLORE</span>
+      <span class="line2">THE UNIVERSE</span>
+      <span class="line3">with <em>Space Explorer</em></span>
+    </h1>
+    <p class="hero-desc">
+      An educational platform providing access to terabytes of NASA data.<br>
+      Explore galaxies, nebulae, and planetary surfaces with detailed zoom<br>
+      capabilities — right in your browser.
+    </p>
+    <div class="hero-cta">
+      <a href="explore.html" class="btn-primary">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        Start Exploring
+      </a>
+      <a href="missions.html" class="btn-ghost">View Missions</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><span class="stat-num">4.7M+</span><span class="stat-lbl">NASA Images</span></div>
+      <div class="stat-div"></div>
+      <div class="stat"><span class="stat-num">127</span><span class="stat-lbl">Missions</span></div>
+      <div class="stat-div"></div>
+      <div class="stat"><span class="stat-num">∞</span><span class="stat-lbl">Zoom Level</span></div>
+    </div>
+  </div>
+
+  <div class="hero-planet">
+    <div class="planet-ring"></div>
+    <div class="planet-body">
+      <div class="planet-glow"></div>
+    </div>
+    <div class="planet-orbit-dot"></div>
+  </div>
+
+  <div class="scroll-hint">
+    <span>Scroll Down</span>
+    <div class="scroll-arrow"></div>
+  </div>
+</section>
+
+<!-- ── FEATURES ── -->
+<section class="features">
+  <div class="section-label">Platform Capabilities</div>
+  <h2 class="section-title">Technology in Service<br>of Space Science</h2>
+
+  <div class="features-grid">
+    <div class="feat-card feat-card--big">
+      <div class="feat-icon">
+        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#00d4ff" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/><path d="M11 8v6M8 11h6"/></svg>
+      </div>
+      <h3>Deep Zoom</h3>
+      <p>Zoom into NASA images up to sub-pixel resolution. Discover details invisible to the naked eye with our advanced image processing technology.</p>
+      <a href="explore.html" class="feat-link">Try It Now →</a>
+      <div class="feat-bg-shape"></div>
+    </div>
+
+    <div class="feat-card">
+      <div class="feat-icon">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#ff6b35" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+      </div>
+      <h3>Interactive Objects</h3>
+      <p>Marked points of interest with scientific cards and contextual information powered by NASA databases.</p>
+    </div>
+
+    <div class="feat-card">
+      <div class="feat-icon">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#a855f7" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+      </div>
+      <h3>Mission Timeline</h3>
+      <p>History of 127 NASA space missions in an interactive, easy-to-navigate timeline format.</p>
+    </div>
+
+    <div class="feat-card">
+      <div class="feat-icon">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#00d4ff" stroke-width="1.5"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+      </div>
+      <h3>Scientific Data</h3>
+      <p>Real data from NASA APOD and Hubble Space Telescope archives, updated daily.</p>
+    </div>
+
+    <div class="feat-card feat-card--accent">
+      <div class="feat-icon">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#ffd700" stroke-width="1.5"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+      </div>
+      <h3>Discoveries</h3>
+      <p>Knowledge base about nebulae, galaxies, and exoplanets with detailed scientific information.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── PREVIEW EXPLORE ── -->
+<section class="preview-section">
+  <div class="preview-content">
+    <div class="section-label">Exploration</div>
+    <h2>See the Universe<br>in a New Way</h2>
+    <p>Our platform transforms massive telescopic images into an interactive experience. Click on any object and get comprehensive scientific information from NASA's extensive databases.</p>
+    <a href="explore.html" class="btn-primary">Open Space Map</a>
+  </div>
+  <div class="preview-visual">
+    <div class="space-viewer-mock">
+      <div class="viewer-header">
+        <div class="viewer-dots">
+          <span></span><span></span><span></span>
+        </div>
+        <span class="viewer-title">Space Explorer — Interactive Viewer</span>
+        <div class="viewer-zoom-badge">🔭 Zoom ×47</div>
+      </div>
+      <div class="viewer-body">
+        <div class="mock-space-img">
+          <img src="https://science.nasa.gov/wp-content/uploads/2023/04/hubble_ngc2903_potw1912a-jpg.webp"
+               alt="Galaxy NGC 2903"
+               onerror="this.src='https://images.unsplash.com/photo-1462331940025-496dfbfc7564?w=600&q=80'">
+          <div class="mock-pin pin-1">
+            <div class="pin-pulse"></div>
+            <div class="pin-dot"></div>
+            <div class="pin-label">NGC 2903<br><small>Galaxy</small></div>
+          </div>
+          <div class="mock-pin pin-2">
+            <div class="pin-pulse"></div>
+            <div class="pin-dot"></div>
+            <div class="pin-label">Nebula<br><small>H II Region</small></div>
+          </div>
+          <div class="mock-zoom-controls">
+            <button>+</button>
+            <div class="zoom-bar"><div class="zoom-fill"></div></div>
+            <button>−</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── MISSIONS TEASER ── -->
+<section class="missions-teaser">
+  <div class="section-label">Featured Missions</div>
+  <h2 class="section-title">Legendary NASA Missions</h2>
+  <div class="mission-cards-row">
+    <div class="mission-mini-card">
+      <div class="mc-img" style="background:linear-gradient(135deg,#1a0533 0%,#3d0d6b 100%)">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/SingleMaltHubble.jpg/400px-SingleMaltHubble.jpg"
+             alt="Hubble"
+             onerror="this.src='https://images.unsplash.com/photo-1462331940025-496dfbfc7564?w=400&q=70'">
+      </div>
+      <div class="mc-info">
+        <span class="mc-year">1990</span>
+        <h4>Hubble Telescope</h4>
+        <p>Changed our understanding of the Universe</p>
+      </div>
+    </div>
+    <div class="mission-mini-card">
+      <div class="mc-img" style="background:linear-gradient(135deg,#1a1a0d 0%,#4a3500 100%)">
+        <img src="https://mars.nasa.gov/system/news_items/main_images/8867_PIA23764-800.jpg"
+             alt="Mars Rover"
+             onerror="this.src='https://images.unsplash.com/photo-1614728894747-a83421e2b9c9?w=400&q=70'">
+      </div>
+      <div class="mc-info">
+        <span class="mc-year">2021</span>
+        <h4>Mars Perseverance</h4>
+        <p>Searching for signs of life on Mars</p>
+      </div>
+    </div>
+    <div class="mission-mini-card">
+      <div class="mc-img" style="background:linear-gradient(135deg,#001a33 0%,#003d6b 100%)">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/James_Webb_Space_Telescope_2009_top.jpg/400px-James_Webb_Space_Telescope_2009_top.jpg"
+             alt="James Webb"
+             onerror="this.src='https://images.unsplash.com/photo-1534996858221-380b92700493?w=400&q=70'">
+      </div>
+      <div class="mc-info">
+        <span class="mc-year">2022</span>
+        <h4>James Webb</h4>
+        <p>Infrared view to the beginning of time</p>
+      </div>
+    </div>
+  </div>
+  <a href="missions.html" class="btn-outline">All Missions →</a>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a href="index.html" class="nav-logo">
+        <svg width="28" height="28" viewBox="0 0 32 32" fill="none">
+          <circle cx="16" cy="16" r="14" stroke="#00d4ff" stroke-width="1.5"/>
+          <circle cx="16" cy="16" r="3" fill="#00d4ff"/>
+          <ellipse cx="16" cy="16" rx="14" ry="5" stroke="#00d4ff" stroke-width="1" opacity=".4"/>
+        </svg>
+        <span>Space<em>Explorer</em></span>
+      </a>
+      <p>An educational platform for exploring NASA space data.</p>
+    </div>
+    <div class="footer-links">
+      <div class="fl-col">
+        <h5>Navigation</h5>
+        <a href="index.html">Home</a>
+        <a href="explore.html">Explore</a>
+        <a href="missions.html">Missions</a>
+        <a href="discoveries.html">Discoveries</a>
+        <a href="about.html">About</a>
+      </div>
+      <div class="fl-col">
+        <h5>NASA Resources</h5>
+        <a href="https://api.nasa.gov/" target="_blank">APOD API</a>
+        <a href="https://hubblesite.org/" target="_blank">Hubble Archive</a>
+        <a href="https://mars.nasa.gov/" target="_blank">Mars Imagery</a>
+        <a href="https://webbtelescope.org/" target="_blank">JWST Gallery</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Space Explorer · NASA Space Apps Challenge</span>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

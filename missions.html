@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Missions — Space Explorer</title>
+<link rel="stylesheet" href="styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Exo+2:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+        <circle cx="16" cy="16" r="14" stroke="#00d4ff" stroke-width="1.5"/>
+        <circle cx="16" cy="16" r="3" fill="#00d4ff"/>
+        <ellipse cx="16" cy="16" rx="14" ry="5" stroke="#00d4ff" stroke-width="1" opacity=".4"/>
+      </svg>
+      <span>Space<em>Explorer</em></span>
+    </a>
+    <button class="burger" id="burger"><span></span><span></span><span></span></button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="explore.html">Explore</a></li>
+      <li><a href="missions.html" class="active">Missions</a></li>
+      <li><a href="discoveries.html">Discoveries</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="page-hero page-hero--missions">
+  <div class="stars-layer" id="starsLayer"></div>
+  <div class="ph-content">
+    <div class="section-label">NASA Space Missions</div>
+    <h1>Space <em>Missions</em></h1>
+    <p>127 expeditions that transformed our understanding of the Universe</p>
+  </div>
+  <div class="timeline-bar">
+    <span>1958</span>
+    <div class="tl-line"><div class="tl-progress"></div></div>
+    <span>2024</span>
+  </div>
+</div>
+
+<section class="missions-page">
+  <div class="missions-filter">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="telescope">Telescopes</button>
+    <button class="filter-btn" data-filter="rover">Rovers</button>
+    <button class="filter-btn" data-filter="probe">Probes</button>
+    <button class="filter-btn" data-filter="station">Stations</button>
+  </div>
+
+  <div class="missions-grid" id="missionsGrid">
+
+    <article class="mission-card" data-category="telescope">
+      <div class="mc-status mc-status--active">Active</div>
+      <div class="mc-visual">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/James_Webb_Space_Telescope_2009_top.jpg/600px-James_Webb_Space_Telescope_2009_top.jpg"
+             alt="James Webb"
+             onerror="this.src='https://images.unsplash.com/photo-1534996858221-380b92700493?w=600&q=80'">
+        <div class="mc-overlay">
+          <span class="mc-tag">Telescope</span>
+        </div>
+      </div>
+      <div class="mc-body">
+        <div class="mc-header">
+          <h3>James Webb Space Telescope</h3>
+          <span class="mc-yr">2021</span>
+        </div>
+        <p>The most powerful space telescope in history. Observes the Universe in infrared, revealing the first galaxies formed 13.7 billion years ago.</p>
+        <div class="mc-facts">
+          <div class="mc-fact"><span>Mirror</span><strong>6.5 m</strong></div>
+          <div class="mc-fact"><span>Orbit</span><strong>L2</strong></div>
+          <div class="mc-fact"><span>Launch</span><strong>Dec 25, 2021</strong></div>
+        </div>
+        <div class="mc-achievements">
+          <div class="ach">🌌 First images of SMACS 0723</div>
+          <div class="ach">⭐ Exoplanet WASP-39b atmosphere</div>
+          <div class="ach">🌀 Stephan's Quintet in detail</div>
+        </div>
+      </div>
+    </article>
+
+    <article class="mission-card" data-category="telescope">
+      <div class="mc-status mc-status--active">Active</div>
+      <div class="mc-visual">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/SingleMaltHubble.jpg/600px-SingleMaltHubble.jpg"
+             alt="Hubble"
+             onerror="this.src='https://images.unsplash.com/photo-1462331940025-496dfbfc7564?w=600&q=80'">
+        <div class="mc-overlay">
+          <span class="mc-tag">Telescope</span>
+        </div>
+      </div>
+      <div class="mc-body">
+        <div class="mc-header">
+          <h3>Hubble Space Telescope</h3>
+          <span class="mc-yr">1990</span>
+        </div>
+        <p>Revolutionary optical telescope. Over 30 years has captured over 1.5 million observations, transforming astronomy with stunning images and groundbreaking discoveries.</p>
+        <div class="mc-facts">
+          <div class="mc-fact"><span>Mirror</span><strong>2.4 m</strong></div>
+          <div class="mc-fact"><span>Orbit</span><strong>540 km</strong></div>
+          <div class="mc-fact"><span>Images</span><strong>1.5M+</strong></div>
+        </div>
+        <div class="mc-achievements">
+          <div class="ach">🌠 Pillars of Creation</div>
+          <div class="ach">📏 Universe expansion rate</div>
+          <div class="ach">🌌 Deep Field observations</div>
+        </div>
+      </div>
+    </article>
+
+    <article class="mission-card" data-category="rover">
+      <div class="mc-status mc-status--active">Active</div>
+      <div class="mc-visual">
+        <img src="https://mars.nasa.gov/system/news_items/main_images/8867_PIA23764-800.jpg"
+             alt="Perseverance"
+             onerror="this.src='https://images.unsplash.com/photo-1614728894747-a83421e2b9c9?w=600&q=80'">
+        <div class="mc-overlay">
+          <span class="mc-tag">Rover</span>
+        </div>
+      </div>
+      <div class="mc-body">
+        <div class="mc-header">
+          <h3>Mars Perseverance Rover</h3>
+          <span class="mc-yr">2021</span>
+        </div>
+        <p>Searching for signs of ancient microbial life on Mars. Carries Ingenuity helicopter - the first powered aircraft on another planet.</p>
+        <div class="mc-facts">
+          <div class="mc-fact"><span>Mass</span><strong>1,025 kg</strong></div>
+          <div class="mc-fact"><span>Location</span><strong>Jezero Crater</strong></div>
+          <div class="mc-fact"><span>Samples</span><strong>24+</strong></div>
+        </div>
+        <div class="mc-achievements">
+          <div class="ach">🪨 Collected rock samples</div>
+          <div class="ach">🚁 Ingenuity 50+ flights</div>
+          <div class="ach">🔬 Oxygen production (MOXIE)</div>
+        </div>
+      </div>
+    </article>
+
+    <article class="mission-card" data-category="rover">
+      <div class="mc-status mc-status--completed">Completed</div>
+      <div class="mc-visual">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Curiosity_Self-Portrait_at_%27Big_Sky%27_Drilling_Site.jpg/600px-Curiosity_Self-Portrait_at_%27Big_Sky%27_Drilling_Site.jpg"
+             alt="Curiosity"
+             onerror="this.src='https://images.unsplash.com/photo-1614728894747-a83421e2b9c9?w=600&q=80'">
+        <div class="mc-overlay">
+          <span class="mc-tag">Rover</span>
+        </div>
+      </div>
+      <div class="mc-body">
+        <div class="mc-header">
+          <h3>Mars Curiosity Rover</h3>
+          <span class="mc-yr">2012</span>
+        </div>
+        <p>Car-sized rover exploring Mars since 2012. Discovered evidence that Mars once had conditions suitable for microbial life.</p>
+        <div class="mc-facts">
+          <div class="mc-fact"><span>Mass</span><strong>899 kg</strong></div>
+          <div class="mc-fact"><span>Location</span><strong>Gale Crater</strong></div>
+          <div class="mc-fact"><span>Distance</span><strong>31+ km</strong></div>
+        </div>
+        <div class="mc-achievements">
+          <div class="ach">💧 Evidence of ancient water</div>
+          <div class="ach">🧪 Organic molecules detected</div>
+          <div class="ach">📸 450,000+ images</div>
+        </div>
+      </div>
+    </article>
+
+    <article class="mission-card" data-category="probe">
+      <div class="mc-status mc-status--active">Active</div>
+      <div class="mc-visual">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Voyager_spacecraft.jpg/600px-Voyager_spacecraft.jpg"
+             alt="Voyager"
+             onerror="this.src='https://images.unsplash.com/photo-1446776653964-20c1d3a81b06?w=600&q=80'">
+        <div class="mc-overlay">
+          <span class="mc-tag">Probe</span>
+        </div>
+      </div>
+      <div class="mc-body">
+        <div class="mc-header">
+          <h3>Voyager 1 & 2</h3>
+          <span class="mc-yr">1977</span>
+        </div>
+        <p>Humanity's farthest spacecraft. Voyager 1 entered interstellar space in 2012. Both carry Golden Records with sounds and images of Earth.</p>
+        <div class="mc-facts">
+          <div class="mc-fact"><span>Distance</span><strong>24B km</strong></div>
+          <div class="mc-fact"><span>Speed</span><strong>61,000 km/h</strong></div>
+          <div class="mc-fact"><span>Power</span><strong>~249 watts</strong></div>
+        </div>
+        <div class="mc-achievements">
+          <div class="ach">🌍 Grand Tour of outer planets</div>
+          <div class="ach">🌌 First interstellar probe</div>
+          <div class="ach">📀 Carries Golden Record</div>
+        </div>
+      </div>
+    </article>
+
+    <article class="mission-card" data-category="station">
+      <div class="mc-status mc-status--active">Active</div>
+      <div class="mc-visual">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/International_Space_Station_after_undocking_of_STS-132.jpg/600px-International_Space_Station_after_undocking_of_STS-132.jpg"
+             alt="ISS"
+             onerror="this.src='https://images.unsplash.com/photo-1446776653964-20c1d3a81b06?w=600&q=80'">
+        <div class="mc-overlay">
+          <span class="mc-tag">Station</span>
+        </div>
+      </div>
+      <div class="mc-body">
+        <div class="mc-header">
+          <h3>International Space Station</h3>
+          <span class="mc-yr">1998</span>
+        </div>
+        <p>Largest human-made structure in space. International collaboration hosting continuous human presence since November 2000.</p>
+        <div class="mc-facts">
+          <div class="mc-fact"><span>Orbit</span><strong>408 km</strong></div>
+          <div class="mc-fact"><span>Speed</span><strong>28,000 km/h</strong></div>
+          <div class="mc-fact"><span>Crew</span><strong>7 people</strong></div>
+        </div>
+        <div class="mc-achievements">
+          <div class="ach">🔬 3,000+ experiments</div>
+          <div class="ach">👨‍🚀 273 astronauts visited</div>
+          <div class="ach">🌍 16 orbits per day</div>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a href="index.html" class="nav-logo">
+        <svg width="28" height="28" viewBox="0 0 32 32" fill="none">
+          <circle cx="16" cy="16" r="14" stroke="#00d4ff" stroke-width="1.5"/>
+          <circle cx="16" cy="16" r="3" fill="#00d4ff"/>
+          <ellipse cx="16" cy="16" rx="14" ry="5" stroke="#00d4ff" stroke-width="1" opacity=".4"/>
+        </svg>
+        <span>Space<em>Explorer</em></span>
+      </a>
+      <p>An educational platform for exploring NASA space data.</p>
+    </div>
+    <div class="footer-links">
+      <div class="fl-col">
+        <h5>Navigation</h5>
+        <a href="index.html">Home</a>
+        <a href="explore.html">Explore</a>
+        <a href="missions.html">Missions</a>
+        <a href="discoveries.html">Discoveries</a>
+        <a href="about.html">About</a>
+      </div>
+      <div class="fl-col">
+        <h5>NASA Resources</h5>
+        <a href="https://api.nasa.gov/" target="_blank">APOD API</a>
+        <a href="https://hubblesite.org/" target="_blank">Hubble Archive</a>
+        <a href="https://mars.nasa.gov/" target="_blank">Mars Imagery</a>
+        <a href="https://webbtelescope.org/" target="_blank">JWST Gallery</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Space Explorer · NASA Space Apps Challenge</span>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
